@@ -21,16 +21,17 @@
     "react-elastic-carousel": "^0.7.5",
     "react-image-scroller": "^0.3.0",
     "react-responsive-carousel": "^3.2.9",
-    "react-scripts": "^3.4.3",
+    "react-router-dom": "^5.3.4",
+    "react-scripts": "^5.0.1",
     "react-swipeable-views": "^0.13.9",
     "react-tooltip": "^4.2.10"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
-    "lint": "eslint ."
+    "start": "cross-env NODE_OPTIONS=--openssl-legacy-provider EXTEND_ESLINT=true ESLINT_NO_DEV_ERRORS=true react-scripts start",
+  "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider EXTEND_ESLINT=true react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject",
+  "lint": "eslint ."
   },
   "eslintConfig": {
     "extends": "react-app"
@@ -51,6 +52,7 @@
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.3.2",
     "@testing-library/user-event": "^7.1.2",
+    "cross-env": "^10.1.0",
     "eslint": "6.8.0",
     "eslint-config-airbnb": "18.1.0",
     "eslint-config-node": "^4.0.0",

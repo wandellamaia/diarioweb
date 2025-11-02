@@ -13,4 +13,4 @@
 <h1>Contato</h1>
 <p>Wandella - wandellamaia@yahoo.com.br</p>
 
-Project Link: https://github.com/wandellamaia/aplicacaoWeb
+Project Link: https://github.com/wandellamaia/diarioweb

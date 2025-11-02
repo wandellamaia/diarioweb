@@ -10,7 +10,7 @@ import {
 import ArrowBackIosOutlinedIcon from '@material-ui/icons/ArrowBackIosOutlined';
 
 import PasswordField from './PasswordField';
-import ButtonCheckbox from './ButtonCheckbox';
+import ButtonCheckbox from './buttonCheckbox';
 import SuccessMessage from './SuccessMessage';
 import Layout from '../../../shared/components/Layout';
 import Colors from '../../../shared/styles/Colors';
@@ -23,7 +23,7 @@ import Loading from '../../../shared/components/LoadingPage';
 
 import * as utils from '../../../shared/utils';
 
-const useStyles = makeStyles((theme) => ({
+const useStyles = makeStyles(() => ({
   root: {
     flexGrow: 1,
     marginTop: 70,
